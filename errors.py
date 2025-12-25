@@ -1,0 +1,2 @@
+class TariffError(Exception):
+    pass
